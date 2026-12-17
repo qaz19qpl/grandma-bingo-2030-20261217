@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "2030 headline: Grandma's self-driving car drops her at bingo, "
-    "parks itself, and texts the family group chat: 'She won again.'"
+    "2030: Grandma's self-driving car drops her at bingo, parks itself, "
+    "and texts the family chat: 'She won again. She's buying the next round.'"
 )
 
 
